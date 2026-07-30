@@ -1,0 +1,9 @@
+namespace GMS.DataAccess.Database
+{
+    public class EmployeeRole
+    {
+        public int EmployeeRoleID { get; set; }
+        public string RoleName { get; set; } = string.Empty;
+        public string? Description { get; set; }
+    }
+}

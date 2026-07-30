@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="GMS.API/GMS.API.csproj" />
+  <Project Path="GMS.Business/GMS.Business.csproj" />
+  <Project Path="GMS.DataAccess/GMS.DataAccess.csproj" />
+</Solution>
